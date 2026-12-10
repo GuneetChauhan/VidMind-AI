@@ -1,0 +1,32 @@
+# Secrets & config
+.env
+
+# Virtual env
+.venv/
+ 
+# Runtime data – never commit these
+vector_db/
+downloads/
+cookies/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Audio / video artefacts
+*.wav
+*.mp4
+*.webm
+*.sqlite3
+*.m4a
+*.opus
+*.ogg
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
